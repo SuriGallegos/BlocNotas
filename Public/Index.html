@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteHub - Panel de Notas</title>
+  <link rel="stylesheet" href="Index.css">
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-brand">
+      <h1>NoteHub</h1>
+    </div>
+    <div class="user-session">
+      <span id="welcome-msg">Cargando...</span>
+      <button id="btn-logout" class="btn-secondary">Cerrar Sesion</button>
+    </div>
+  </header>
+
+  <main class="app-container">
+    
+    <section class="card">
+      <h2>Nueva Nota / Gist</h2>
+      <form id="form-create-note" class="note-form">
+        <input type="text" id="note-title" placeholder="Titulo de la nota" required>
+        <textarea id="note-content" placeholder="Escribe el contenido o aqui..." required></textarea>
+        
+        <div class="form-row">
+          <input type="text" id="note-tags" placeholder="Tags (ej. js, backend, api)">
+          <input type="text" id="note-category" placeholder="Categoria (ej. DevOps)">
+        </div>
+
+        <label class="checkbox-label">
+          <input type="checkbox" id="note-public"> 
+          <span>Hacer publica estilo Gist (Cualquiera podra verla en el buscador publico)</span>
+        </label>
+
+        <button type="submit" class="btn-primary">Guardar Nota</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Buscador Avanzado (6 Filtros)</h2>
+      <div class="search-grid">
+        <input type="text" id="search-query" placeholder="1. Buscar texto en titulo/contenido">
+        <input type="text" id="search-tag" placeholder="2. Tag especifico">
+        <input type="text" id="search-category" placeholder="3. Categoria">
+        <input type="date" id="search-start" title="4. Desde fecha">
+        <input type="date" id="search-end" title="5. Hasta fecha">
+      </div>
+      <button id="btn-search" class="btn-search">Buscar Notas</button>
+    </section>
+
+    <section>
+      <h2>Resultados de Notas</h2>
+      <div id="notes-container" class="notes-grid"></div>
+    </section>
+
+  </main>
+
+  <script src="auth.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteHub - Iniciar Sesion / Registro</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-header">
+      <h1>NoteHub</h1>
+      <p>Gestor de notas privadas y snippets publicos</p>
+    </div>
+
+    <div class="auth-tabs">
+      <button id="tab-login" class="tab-btn active" onclick="switchTab('login')">Iniciar Sesion</button>
+      <button id="tab-register" class="tab-btn" onclick="switchTab('register')">Crear Cuenta</button>
+    </div>
+
+    <form id="form-login" class="auth-form">
+      <div class="input-group">
+        <label for="login-email">Correo Electronico</label>
+        <input type="email" id="login-email" placeholder="tu@correo.com" required>
+      </div>
+
+      <div class="input-group">
+        <label for="login-password">Contrasena</label>
+        <input type="password" id="login-password" placeholder="••••••••" required>
+      </div>
+
+      <button type="submit" class="btn-primary">Entrar al Panel</button>
+    </form>
+
+    <form id="form-register" class="auth-form hidden">
+      <div class="input-group">
+        <label for="reg-username">Nombre de Usuario</label>
+        <input type="text" id="reg-username" placeholder="ej. dev_user" required>
+      </div>
+
+      <div class="input-group">
+        <label for="reg-email">Correo Electronico</label>
+        <input type="email" id="reg-email" placeholder="tu@correo.com" required>
+      </div>
+
+      <div class="input-group">
+        <label for="reg-password">Contrasena</label>
+        <input type="password" id="reg-password" placeholder="••••••••" required>
+      </div>
+
+      <button type="submit" class="btn-primary">Registrarse</button>
+    </form>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>
